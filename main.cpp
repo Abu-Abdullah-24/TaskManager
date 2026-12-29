@@ -9,11 +9,8 @@ int main()
 
     ShowTasks();
     AddTask();
-<<<<<<< HEAD
     EditTask();
-=======
     DeleteTask();
->>>>>>> origin/main
 
     return 0;
 }
